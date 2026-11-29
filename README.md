@@ -117,6 +117,9 @@ A terminal-based music downloader project.
 
 ### 🌐 Web Development & Digital Products
 
+**[Sekerera Wall Art](https://github.com/MarcelNazare/sekerera-wall-art)**  
+A simple, animated one-page website for Sekerera, a custom wall art brand. One wall at a time.
+
 **[Wona Design Studio](https://github.com/MarcelNazare/Wona-Design-Studio-Site)**  
 A website for a creative studio focused on brand strategy, identity, and digital experiences.
 
