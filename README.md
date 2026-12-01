@@ -53,8 +53,8 @@ A retail sales analytics project exploring business data and sales performance.
 **[Social Media Impact On Teen Mental Health](https://github.com/MarcelNazare/Social-Media-Impact-on-Teen-Mental-Health)**  
 Data analysis and predictive modeling on social media's impact on teen mental health and academic performance, with policy recommendations.
 
-**[Zambia IPC Vulnerability Tracker>](https://github.com/MarcelNazare/Zambia-IPC-Vulnerability-Tracker)**  
-An automated data pipeline designed to ingest, normalize, analyze, and visualize Zambia's Integrated Food Security Phase Classification (IPC) Acute Food Insecurity data. 
+**[Zambia IPC Vulnerability Tracker](https://github.com/MarcelNazare/Zambia-IPC-Vulnerability-Tracker)**  
+An automated data pipeline designed to ingest, normalize, analyze, and visualize Zambia's Integrated Food Security Phase Classification (IPC) Acute Food Insecurity data.
 
 **[Tanzania Tourism Expenditure Classifier](https://github.com/MarcelNazare/Tanzania-Tourism-Expenditure-Classifier)**  
 A machine learning project focused on classifying tourist expenditure categories using Tanzania tourism survey data.
@@ -65,7 +65,10 @@ A Python project focused on generating Key Performance Indicators (KPIs).
 **[Dashboard-KPI-Generator](https://github.com/MarcelNazare/Dashboard-KPI-Generator)**  
 A Python CLI tool that uses Google Gemini to turn CSV schemas into executive Power BI KPI catalogs, multi-page dashboard blueprints, and DAX measures.
 
-### 🖥️ Desktop Applications & Productivity Tools
+### 📱 Desktop & Mobile Applications
+
+**[Katundu](https://github.com/MarcelNazare/Katundu)**  
+A local-first Android inventory and sales tracker for managing stock, restocks, sales, and gross profit without invoicing overhead.
 
 **[Winnow](https://github.com/MarcelNazare/Winnow)**  
 A desktop productivity application designed to streamline workflows through a modern, lightweight interface.
@@ -135,14 +138,10 @@ A mobile-first website concept for a management consultancy.
 **[Trust and Booking Demo](https://github.com/MarcelNazare/Trust-and-Booking-Demo)**  
 A multi-page booking website concept for a cleaning company.
 
-### 🔬 Research, Learning & Social Impact
-
-**[Social-Media-Impact-on-Teen-Mental-Health](https://github.com/MarcelNazare/Social-Media-Impact-on-Teen-Mental-Health)**  
-A research-style website exploring social media's impact on teen mental health.
+### 🔬 Learning & Foundations
 
 **[ICU_STARTER](https://github.com/MarcelNazare/ICU_STARTER)**  
 An introductory C programming repository containing small, focused learning projects.
-
 ---
 
 ## Technologies & Tools
