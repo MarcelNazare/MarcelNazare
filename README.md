@@ -142,6 +142,7 @@ A multi-page booking website concept for a cleaning company.
 
 **[ICU_STARTER](https://github.com/MarcelNazare/ICU_STARTER)**  
 An introductory C programming repository containing small, focused learning projects.
+
 ---
 
 ## Technologies & Tools
