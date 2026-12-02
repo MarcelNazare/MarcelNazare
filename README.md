@@ -81,7 +81,7 @@ A native PWA launcher for Windows, designed as a lightweight alternative to heav
 **[WhatsAppLeadCapture](https://github.com/MarcelNazare/WhatsAppLeadCapture)**  
 A lightweight JavaScript project for capturing and directing business leads through WhatsApp.
 
-**[FitMyCV](https://github.com/MarcelNazare/fitmycv)** · `Next.js 16` · `Google Gemini`  
+**[FitMyCV](https://github.com/MarcelNazare/fitmycv)**
 An AI career assistant that tailors resumes and cover letters to specific job descriptions, generating ATS match scores, interview prep guides, and company research.
 
 **[Brand-Strategy-Generator](https://github.com/MarcelNazare/Brand-Strategy-Generator)**  
