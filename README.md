@@ -81,7 +81,7 @@ A native PWA launcher for Windows, designed as a lightweight alternative to heav
 **[WhatsAppLeadCapture](https://github.com/MarcelNazare/WhatsAppLeadCapture)**  
 A lightweight JavaScript project for capturing and directing business leads through WhatsApp.
 
-**[FitMyCV](https://github.com/MarcelNazare/fitmycv)**
+**[FitMyCV](https://github.com/MarcelNazare/fitmycv)**  
 An AI career assistant that tailors resumes and cover letters to specific job descriptions, generating ATS match scores, interview prep guides, and company research.
 
 **[Brand-Strategy-Generator](https://github.com/MarcelNazare/Brand-Strategy-Generator)**  
@@ -111,6 +111,9 @@ A gold trading strategy backtester designed to evaluate strategies and market co
 A Python-based forex signal bot that sends trade setups to Telegram, incorporating risk management and position sizing.
 
 ### 🛠️ Systems & Developer Tools
+
+**[Django Native](https://github.com/MarcelNazare/django-native)**  
+An open-source, Python-first toolkit for building Django projects, analyzing dependencies and resources, generating versioned build plans, compiling applications into native binaries, and packaging distributable, validatable artifacts.
 
 **[AutoGit](https://github.com/MarcelNazare/AutoGit)**  
 A C command-line utility designed to simplify Git workflows, including remote configuration, staging, commits, and pushing.
