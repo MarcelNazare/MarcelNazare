@@ -56,7 +56,7 @@ Data analysis and predictive modeling on social media's impact on teen mental he
 **[Zambia IPC Vulnerability Tracker](https://github.com/MarcelNazare/Zambia-IPC-Vulnerability-Tracker)**  
 An automated data pipeline designed to ingest, normalize, analyze, and visualize Zambia's Integrated Food Security Phase Classification (IPC) Acute Food Insecurity data.
 
-**[Tanzania Tourism Expenditure Classifier](https://github.com/MarcelNazare/Tanzania-Tourism-Expenditure-Classifier)**  
+**[Tanzania Tourism Expenditure Classifier](https://github.com/MarcelNazare/Tanzania-Tourism-Expenditure-Classsifier)**  
 A machine learning project focused on classifying tourist expenditure categories using Tanzania tourism survey data.
 
 **[KPI-Generator](https://github.com/MarcelNazare/KPI-Generator)**  
