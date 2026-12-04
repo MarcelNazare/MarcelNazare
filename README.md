@@ -126,6 +126,9 @@ A terminal-based music downloader project.
 
 ### 🌐 Web Development & Digital Products
 
+**[Nova & Co. Website](https://github.com/MarcelNazare/nova-and-co/)**  
+An online storefront for Nova & Co., a retail and commerce brand starting in Zambia, offering beauty, hair, fashion accessories and lifestyle products. Customers fill a bag and send their order on WhatsApp. Content is managed with Keystatic.
+
 **[Sekerera Wall Art](https://github.com/MarcelNazare/sekerera-wall-art)**  
 A simple, animated one-page website for Sekerera, a custom wall art brand. One wall at a time.
 
