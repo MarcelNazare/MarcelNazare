@@ -126,6 +126,9 @@ A terminal-based music downloader project.
 
 ### 🌐 Web Development & Digital Products
 
+**[Tunely](https://github.com/MarcelNazare/Tunely/)**  
+A Spotify-powered web app for browsing artist catalogues, exploring discographies, and queuing metadata-rich music downloads - all from a clean, dark-themed UI.
+
 **[Nova & Co. Website](https://github.com/MarcelNazare/nova-and-co/)**  
 An online storefront for Nova & Co., a retail and commerce brand starting in Zambia, offering beauty, hair, fashion accessories and lifestyle products. Customers fill a bag and send their order on WhatsApp. Content is managed with Keystatic.
 
