@@ -67,6 +67,9 @@ A Python CLI tool that uses Google Gemini to turn CSV schemas into executive Pow
 
 ### 📱 Desktop & Mobile Applications
 
+**[Reflectia](https://github.com/MarcelNazare/reflectia-android)**  
+A thought-taking and philosophical self-reflection Android app designed to cultivate self-awareness, introspection, and personal growth.
+
 **[Katundu](https://github.com/MarcelNazare/Katundu)**  
 A local-first Android inventory and sales tracker for managing stock, restocks, sales, and gross profit without invoicing overhead.
 
