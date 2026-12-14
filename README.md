@@ -101,6 +101,9 @@ A gold trading analysis project focused on liquidity sweeps, Change of Character
 **[LiquidityTracker](https://github.com/MarcelNazare/LiquidityTracker)**  
 A Go-based signal scanner and backtester for liquidity-trap trading strategies.
 
+**[AlphaQuant-M15-MQL5-Expert-Advisor-Studio](https://github.com/MarcelNazare/AlphaQuant-M15-MQL5-Expert-Advisor-Studio)**  
+Quantitative MetaTrader 5 (MQL5) M15 Expert Advisor & interactive backtesting studio combining Ornstein-Uhlenbeck Z-score, OLS regression, Kalman filtering, and ATR risk sizing.
+
 **[AURUM-ZONES](https://github.com/MarcelNazare/AURUM-ZONES)**  
 A Python system for gold market analysis, identifying entry zones and generating trade parameters.
 
